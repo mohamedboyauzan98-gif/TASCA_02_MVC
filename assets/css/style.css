@@ -1,0 +1,60 @@
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f7fb;
+}
+
+main {
+    flex: 1;
+}
+
+.hero {
+    background: white;
+    padding: 80px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-top: 40px;
+}
+
+.hero i {
+    color: #0d6efd;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.table th,
+.table td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.empty-state {
+    background: white;
+    border-radius: 15px;
+}
+
+.empty-state i {
+    color: #adb5bd;
+}
+
+.footer {
+    background: #212529;
+    color: white;
+    margin-top: 40px;
+}
+
+.btn {
+    transition: transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
